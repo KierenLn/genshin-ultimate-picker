@@ -35,6 +35,13 @@
         "region": "Mondstadt"
     },
     {
+        "name": "Anastasya",
+        "element": "Cryo",
+        "weapon": "Bow",
+        "region": "Snezhnaya",
+        "archon": "8"
+    },
+    {
         "name": "Arataki Itto",
         "element": "Geo",
         "weapon": "Claymore",
@@ -146,6 +153,12 @@
         "element": "Hydro",
         "weapon": "Sword",
         "region": "Mondstadt"
+    },
+    {
+        "name": "Danica",
+        "element": "Electro",
+        "weapon": "Claymore",
+        "region": "Snezhnaya"
     },
     {
         "name": "Dehya",
